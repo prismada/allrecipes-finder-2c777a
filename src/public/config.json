@@ -1,0 +1,8 @@
+{
+  "name": "AllRecipes Finder",
+  "tagline": "Search and discover recipes from AllRecipes",
+  "example": "Find me a recipe for chocolate chip cookies on AllRecipes",
+  "buttonText": "Search",
+  "workingText": "Searching...",
+  "statusText": "AllRecipes Finder is working..."
+}
